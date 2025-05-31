@@ -1,0 +1,1 @@
+![Embedding Vector](https://www.pinecone.io/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fvr8gru94%2Fproduction%2F9a4dc90a3dd063fabbfa8481ed63faee5e7ea045-1770x776.png&w=1920&q=75)
